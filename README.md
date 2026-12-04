@@ -20,3 +20,14 @@ Lista de tarefas
 
  
 [meu linkedin](https://www.linkedin.com/in/luiz-armando-9692011b7/)
+
+
+Fazer Tabela
+
+numero | nome | nota 
+---|---|---
+1 | Luiz | 10 
+2 | Priscilla | 8,5
+3 | Luisa | 9
+
+
